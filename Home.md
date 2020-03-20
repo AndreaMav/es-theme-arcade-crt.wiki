@@ -13,6 +13,6 @@ this theme is dedicated to use with old style, Monitor CRT 15 khz. ( 4x3 video f
 
 # How to use
 
-* Requires a Pi2/3 (videos are very choppy on a Pi0/1)
+* Requires a Pi2/3/4/4b (videos are very choppy on a Pi0/1)
 * Install latest version of retropie through the setup script (versions after 4.1.8 work)
 * Add elements to your gamelist to reference videos for each game on your pi (videos can be stored anywhere just like images)
