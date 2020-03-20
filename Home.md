@@ -19,7 +19,7 @@ this theme is dedicated to use with old style, Monitor CRT 15 khz. ( 4x3 video f
 
 ## First Preview
 
-![Zx Spectrum Theme](IMG_6468.JPG)
+![Zx Spectrum Theme](https://freeimage.host/i/img-6468.J20zYP)
 
 ![Sega MasterSystem Theme](https://freeimage.host/i/J20x3B)
-/Users/and/Desktop/zx spectrum.JPG
+
