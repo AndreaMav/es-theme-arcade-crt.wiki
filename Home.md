@@ -4,7 +4,7 @@ this theme is dedicated to use with old style, Monitor CRT 15 khz. ( 4x3 video f
 
 **es-theme-arcade-crt**
 
-# active specifications
+# Active specifications
 
 
 * Video Support
