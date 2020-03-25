@@ -29,3 +29,7 @@ this theme is dedicated to use with old style, Monitor CRT 15 khz. ( 4x3 video f
 ![Preview Gameboy internal theme](https://github.com/AndreaMav/es-theme-arcade-crt/blob/master/preview%20gb.JPG)
 ![Preview Megadrive Internal Theme](https://github.com/AndreaMav/es-theme-arcade-crt/blob/master/preview%20megadrive.JPG)
 ![Preview Intellivision internal theme](https://github.com/AndreaMav/es-theme-arcade-crt/blob/master/preview%20intellivision.JPG)
+
+SIMPLY VIDEO PREVIEW
+
+![Video Preview](https://github.com/AndreaMav/es-theme-arcade-crt/blob/master/IMG_6482.MOV)
