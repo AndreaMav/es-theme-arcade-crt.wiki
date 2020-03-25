@@ -26,3 +26,6 @@ this theme is dedicated to use with old style, Monitor CRT 15 khz. ( 4x3 video f
 ![Preview Atari Lynx internal Theme](https://github.com/AndreaMav/es-theme-arcade-crt/blob/master/preview%20atari%20lynx.JPG)
 ![Preview Daphne internal Theme](https://github.com/AndreaMav/es-theme-arcade-crt/blob/master/preview%20daphne.JPG)
 ![Preview Dreamcast internal Theme](https://github.com/AndreaMav/es-theme-arcade-crt/blob/master/preview%20dreamcast.JPG)
+![Preview Gameboy internal theme](https://github.com/AndreaMav/es-theme-arcade-crt/blob/master/preview%20gb.JPG)
+![Preview Megadrive Internal Theme](https://github.com/AndreaMav/es-theme-arcade-crt/blob/master/preview%20megadrive.JPG)
+![Preview Intellivision internal theme](https://github.com/AndreaMav/es-theme-arcade-crt/blob/master/preview%20intellivision.JPG)
