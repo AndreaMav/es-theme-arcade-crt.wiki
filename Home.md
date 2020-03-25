@@ -1,6 +1,7 @@
 **Welcome to the es-theme-arcade-crt wiki!**
 
 this theme is dedicated to use with old style, Monitor CRT 15 khz. ( 4x3 video format)
+320x240p
 
 **es-theme-arcade-crt**
 
