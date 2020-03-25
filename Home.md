@@ -23,3 +23,4 @@ this theme is dedicated to use with old style, Monitor CRT 15 khz. ( 4x3 video f
 
 ![Sega MasterSystem Theme](https://freeimage.host/i/J20x3B)
 
+![](https://github.com/AndreaMav/es-theme-arcade-crt/raw/master/preview.png)
