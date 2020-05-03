@@ -21,6 +21,8 @@ this theme is dedicated to use with old style, Monitor CRT 15 khz. ( 4x3 video f
 ## First Preview
 **MAIN PAGE** and **Some Internal Theme Dedicated**
 
+[arcade crt theme video](https://youtu.be/PvS_BpoUQcg)
+
 ![](https://github.com/AndreaMav/es-theme-arcade-crt/raw/master/preview.png)
 ![Preview Amiga Internal Theme](https://github.com/AndreaMav/es-theme-arcade-crt/blob/master/preview%20amiga.JPG)
 ![Preview Commodore 64 Internal Theme](https://github.com/AndreaMav/es-theme-arcade-crt/blob/master/preview%20commodore%2064.JPG)
